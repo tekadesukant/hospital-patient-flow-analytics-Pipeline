@@ -9,6 +9,7 @@ Implement a star schema in Synapse SQL Pool for efficient querying.
 Enable Version Control with Git.
 
 ## Project Structure
+```
 real-time-patient-flow-azure/
 │
 ├── databricks-notebooks/  # Transformation notebooks
@@ -21,3 +22,4 @@ real-time-patient-flow-azure/
 │   └── SQL_pool_quries.sql
 ├── git_commands/                  # Git Commands
 └── README.md              # Project documentation
+```
